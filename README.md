@@ -15,8 +15,9 @@ Bu depo, resmi Redragon yazılımının telifli ikili dosyalarını dağıtmadan
 ## Kurulum ve Kullanım
 
 ### 1. Resmi Yazılımı Kurun
-Öncelikle Redragon'un resmi yazılım sayfasından **BRAHMA K586-PRO** yazılımını indirip normal şekilde kurun:
-- Resmi Sayfa: https://redragonshop.com/pages/software
+Öncelikle Redragon'un resmi **BRAHMA K586-PRO** yazılımını indirip normal şekilde kurun:
+- **Doğrudan İndirme (Resmi Redragon CDN):** [REDRAGON_K586RGB-PRO_BRAHMA_PRO_MECHANICAL_KEYBOARD_SOFTWARE.zip](https://cdn.shopify.com/s/files/1/0012/4957/4961/files/REDRAGON_K586RGB-PRO_BRAHMA_PRO_MECHANICAL_KEYBOARD_SOFTWARE.zip?5475)
+- **Alternatif Resmi Sayfa:** https://redragonshop.com/pages/software *(Listeden `BRAHMA K586-PRO` seçin)*
 
 > **Uyarı:** Kurulum paketinin içinde çıkan `Update Program.exe` (veya `RESET ...`) firmware aracını **çalıştırmayın**; farklı bölge firmware'i klavyenizi kullanılamaz hale getirebilir.
 
